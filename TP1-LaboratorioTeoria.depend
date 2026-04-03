@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1775176699 source:c:\users\biann\onedrive\escritorio\tp1-laboratorioteoria\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
